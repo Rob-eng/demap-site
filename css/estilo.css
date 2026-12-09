@@ -295,7 +295,9 @@ body::before {                  /* pinta a faixa de safe-area no topo */
 
 /* ---------- 11. Rodapé ---------- */
 .rodape { padding-block: 2rem; border-top: 1px solid var(--linha); color: var(--tinta-2); }
-.rodape .miolo { display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; justify-content: space-between; }
+.rodape .miolo { display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; justify-content: space-between; align-items: center; }
+.rodape .nexo { display: inline-flex; align-items: center; gap: 0.6rem; }
+.rodape .nexo img { height: 40px; width: auto; }
 
 /* Animação de entrada do hero: parte de um estado visível */
 @media (prefers-reduced-motion: no-preference) {
